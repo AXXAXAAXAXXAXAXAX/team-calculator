@@ -6,7 +6,7 @@ namespace TeamCalculator
     {
         static void Multiply()
         {
-            Console.WriteLine("Операция * пока не реализована.");
+            Console.WriteLine($"{a} * {b} = {a * b}");
         }
     }
 }
