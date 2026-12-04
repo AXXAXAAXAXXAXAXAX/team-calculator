@@ -6,7 +6,7 @@ namespace TeamCalculator
     {
         static void Add()
         {
-            Console.WriteLine("Операция + пока не реализована.");
+            Console.WriteLine($"{a} + {b} = {a + b}");
         }
     }
 }
