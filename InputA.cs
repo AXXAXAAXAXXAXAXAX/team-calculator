@@ -6,7 +6,8 @@ namespace TeamCalculator
     {
         static void InputA()
         {
-            Console.WriteLine("Ввод A пока не реализован.");
+            Console.Write("Введите A: ");
+            a = Convert.ToDouble(Console.ReadLine());
         }
     }
 }
